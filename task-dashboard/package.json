@@ -1,0 +1,12 @@
+{
+  "name": "task-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive Dynamic Task Dashboard Platform (React + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "test:crud": "npm --prefix server run test:crud"
+  }
+}
